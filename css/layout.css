@@ -1,0 +1,403 @@
+
+/* Navigation */
+.navbar {
+    position:relative;
+    z-index:5;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:24px;
+    flex-wrap:wrap;
+    padding:18px max(5%,calc((100% - 1280px)/2));
+    background:var(--paper);
+    border-bottom:1px solid var(--line)
+}
+
+.logo {
+    font-family:Manrope,sans-serif;
+    font-size:1.8rem;
+    font-weight:800;
+    letter-spacing:-.075em;
+    color:var(--cherry)
+}
+
+.logo::before {
+    content:'\2726';
+    display:inline-grid;
+    place-items:center;
+    width:34px;
+    height:34px;
+    margin-right:8px;
+    background:var(--matcha);
+    border-radius:12px;
+    font-size:1.35rem;
+    vertical-align:3px
+}
+
+.nav-links {
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    flex-wrap:wrap;
+    gap:8px 24px;
+    padding:0;
+    margin:0;
+    list-style:none
+}
+
+.nav-links a {
+    display:inline-block;
+    color:var(--ink);
+    font-weight:700;
+    font-size:.87rem;
+    padding:10px 0;
+    transition:color .2s
+}
+
+.nav-links a:hover,.nav-links a[aria-current=page] {
+    color:var(--cherry)
+}
+
+.nav-links li:last-child a {
+    background:var(--cherry);
+    color:white;
+    border-radius:100px;
+    padding:11px 18px
+}
+
+.nav-links li:last-child a:hover {
+    background:var(--cherry-dark)
+}
+
+/* Hero */
+.hero {
+    width:min(1380px,94%);
+    margin:24px auto 0;
+    padding:clamp(42px,6vw,90px);
+    min-height:570px;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    align-items:center;
+    gap:30px;
+    position:relative;
+    overflow:hidden;
+    border-radius:42px;
+    background:var(--matcha)
+}
+
+.hero::before {
+    content:'';
+    position:absolute;
+    width:450px;
+    height:450px;
+    border:2px solid rgba(104,21,47,.16);
+    border-radius:50%;
+    right:-150px;
+    top:-150px
+}
+
+.hero::after {
+    content:'LEARN  •  GROW  •  CREATE';
+    position:absolute;
+    right:45px;
+    bottom:24px;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:.24em;
+    color:var(--cherry);
+    opacity:.75
+}
+
+.hero-text {
+    position:relative;
+    z-index:1;
+    max-width:700px
+}
+
+.hero-text::before {
+    content:'ОНЛАЙН-ШКОЛА НОВОГО ПОКОЛІННЯ';
+    display:inline-block;
+    margin-bottom:26px;
+    padding:9px 15px;
+    border:1.5px solid rgba(104,21,47,.3);
+    border-radius:100px;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:.12em;
+    color:var(--cherry)
+}
+
+.hero h1 {
+    color:var(--cherry);
+    font-size:clamp(4.2rem,9vw,8.6rem);
+    letter-spacing:-.085em;
+    margin-bottom:12px
+}
+
+.hero h2 {
+    max-width:550px;
+    color:var(--cherry-dark);
+    font-size:clamp(1.35rem,2.6vw,2.4rem);
+    line-height:1.25;
+    letter-spacing:-.05em;
+    margin-bottom:28px
+}
+
+.hero p {
+    max-width:530px
+}
+
+.hero .btn {
+    margin:0 10px 10px 0
+}
+
+.hero .btn-blue {
+    background:var(--cherry);
+    color:white
+}
+
+.hero .btn-gold {
+    background:var(--paper);
+    color:var(--cherry)
+}
+
+.hero .btn span {
+    position:static
+}
+
+.hero-image {
+    position:relative;
+    z-index:1;
+    display:block;
+    width:100%;
+    max-width:520px;
+    max-height:440px;
+    object-fit:contain;
+    justify-self:center;
+    filter:drop-shadow(0 25px 20px rgba(67,16,32,.13))
+}
+
+/* General sections */
+.section {
+    padding:80px max(5%,calc((100% - 1200px)/2));
+    text-align:center
+}
+
+.section>h1,.section>h2 {
+    color:var(--cherry);
+    margin-bottom:22px
+}
+
+.section>p {
+    max-width:680px;
+    margin:0 auto 35px;
+    color:var(--muted)
+}
+
+.content-list {
+    max-width:700px;
+    margin:24px auto 34px;
+    padding-left:25px;
+    text-align:left
+}
+
+.content-list li {
+    padding:7px 0
+}
+
+.section:not(.tutors-section)>.content-list {
+    background:var(--paper);
+    padding:26px 32px 26px 55px;
+    border-radius:var(--radius)
+}
+
+/* About feature band */
+.about-school {
+    position:relative;
+    overflow:hidden;
+    width:min(1380px,94%);
+    margin:26px auto 0;
+    padding:90px 6% 85px;
+    border-radius:42px;
+    background:var(--paper)
+}
+
+.gold-line {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:12px;
+    background:linear-gradient(90deg,var(--cherry) 0 34%,var(--coral) 34% 68%,var(--matcha) 68%)
+}
+
+.school-description {
+    max-width:1020px;
+    margin:0 auto 50px;
+    text-align:center
+}
+
+.school-description::before {
+    content:'ЧОМУ NSCHOOL?';
+    display:block;
+    margin-bottom:20px;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:.2em;
+    color:var(--cherry)
+}
+
+.school-description p {
+    font-family:Manrope,sans-serif;
+    font-size:clamp(1.35rem,2.5vw,2.25rem);
+    font-weight:800;
+    line-height:1.35;
+    letter-spacing:-.04em;
+    color:var(--cherry-dark)
+}
+
+.school-benefits {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    max-width:1100px;
+    margin:0 auto 34px
+}
+
+.benefit {
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:22px;
+    padding:32px 28px;
+    background:var(--milk);
+    border:1px solid var(--line);
+    border-radius:28px
+}
+
+.benefit:nth-child(2) {
+    background:#f2eaf7
+}
+
+.benefit:nth-child(3) {
+    background:#f9e9e2
+}
+
+.benefit-icon {
+    width:70px;
+    height:70px;
+    min-width:70px;
+    display:grid;
+    place-items:center;
+    border-radius:23px;
+    background:var(--matcha)
+}
+
+.benefit:nth-child(2) .benefit-icon {
+    background:var(--lilac)
+}
+
+.benefit:nth-child(3) .benefit-icon {
+    background:var(--coral)
+}
+
+.benefit-icon img {
+    width:38px;
+    height:38px;
+    object-fit:contain
+}
+
+.benefit p {
+    margin:0;
+    color:var(--ink);
+    font-size:1rem;
+    font-weight:600
+}
+
+.school-bottom {
+    max-width:1100px;
+    margin:0 auto;
+    padding:28px 36px;
+    background:var(--cherry);
+    color:var(--paper);
+    border-radius:26px;
+    text-align:center
+}
+
+.school-bottom p {
+    margin:0;
+    font-weight:600;
+    font-size:clamp(1rem,1.5vw,1.2rem)
+}
+
+/* Footer */
+footer {
+    padding:55px 6%;
+    background:var(--cherry-dark);
+    color:#f7eee9;
+    text-align:center
+}
+
+footer h3 {
+    font-size:1.65rem;
+    color:var(--matcha)
+}
+
+footer p {
+    margin:5px 0;
+    color:#f0dfe2
+}
+
+/* Mobile navigation toggle: hidden on desktop */
+.nav-toggle {
+    display:none;
+    align-items:center;
+    justify-content:center;
+    width:46px;
+    height:46px;
+    border:2px solid var(--cherry);
+    border-radius:12px;
+    background:var(--paper);
+    color:var(--cherry);
+    cursor:pointer;
+}
+
+.nav-toggle-bars,
+.nav-toggle-bars::before,
+.nav-toggle-bars::after {
+    display:block;
+    width:22px;
+    height:2px;
+    background:currentColor;
+    position:relative;
+    transition:transform .2s;
+}
+
+.nav-toggle-bars::before,
+.nav-toggle-bars::after {
+    content:'';
+    position:absolute;
+    left:0;
+}
+
+.nav-toggle-bars::before {
+    top:-7px;
+}
+
+.nav-toggle-bars::after {
+    top:7px;
+}
+
+.nav-toggle[aria-expanded=true] .nav-toggle-bars {
+    background:transparent;
+}
+
+.nav-toggle[aria-expanded=true] .nav-toggle-bars::before {
+    transform:translateY(7px) rotate(45deg);
+    background:var(--cherry);
+}
+
+.nav-toggle[aria-expanded=true] .nav-toggle-bars::after {
+    transform:translateY(-7px) rotate(-45deg);
+    background:var(--cherry);
+}

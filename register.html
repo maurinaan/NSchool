@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація — NSchool</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Головна навігація">
+            <a class="logo" href="index.html">NSchool</a>
+
+            <button class="nav-toggle" type="button"
+                    aria-label="Відкрити меню"
+                    aria-controls="site-nav-links"
+                    aria-expanded="false">
+                <span class="nav-toggle-bars" aria-hidden="true"></span>
+            </button>
+
+            <ul id="site-nav-links" class="nav-links">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="tutors.html">Репетитори</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+                <li><a href="profile.html">Мій профіль</a></li>
+                <li><a href="login.html">Увійти</a></li>
+                <li><a href="register.html" aria-current="page">Реєстрація</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="auth-page">
+        <section class="form-card">
+            <h1>Реєстрація</h1>
+
+            <form id="register-form">
+                <label for="fullname">ПІБ:</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Введіть ПІБ"
+                    autocomplete="name"
+                    minlength="3"
+                    required
+                >
+
+                <label for="email">Електронна пошта:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Введіть пошту"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="password">Пароль:</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Введіть пароль"
+                    autocomplete="new-password"
+                    minlength="8"
+                    required
+                >
+
+                <label for="confirm-password">Підтвердіть пароль:</label>
+                <input
+                    type="password"
+                    id="confirm-password"
+                    name="confirm-password"
+                    placeholder="Повторіть пароль"
+                    autocomplete="new-password"
+                    minlength="8"
+                    required
+                >
+
+                <button class="btn btn-gold" type="submit">
+                    Зареєструватися
+                </button>
+            </form>
+
+            <p id="register-message" class="message"
+               role="status" aria-live="polite"></p>
+
+            <p>
+                Вже маєте акаунт?
+                <a href="login.html">Увійти</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 NSchool</p>
+    </footer>
+</body>
+</html>

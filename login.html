@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вхід — NSchool</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Головна навігація">
+            <a class="logo" href="index.html">NSchool</a>
+
+            <button class="nav-toggle" type="button"
+                    aria-label="Відкрити меню"
+                    aria-controls="site-nav-links"
+                    aria-expanded="false">
+                <span class="nav-toggle-bars" aria-hidden="true"></span>
+            </button>
+
+            <ul id="site-nav-links" class="nav-links">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="tutors.html">Репетитори</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+                <li><a href="profile.html">Мій профіль</a></li>
+                <li><a href="login.html" aria-current="page">Увійти</a></li>
+                <li><a href="register.html">Реєстрація</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="auth-page">
+        <section class="form-card">
+            <h1>Вхід</h1>
+
+            <form id="login-form">
+                <label for="email">Електронна пошта:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Введіть пошту"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="password">Пароль:</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Введіть пароль"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button class="btn btn-blue" type="submit">Увійти</button>
+            </form>
+
+            <p id="login-message" class="message"
+               role="status" aria-live="polite"></p>
+
+            <p>
+                Ще не маєте акаунту?
+                <a href="register.html">Зареєструватися</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 NSchool</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій профіль — NSchool</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Головна навігація">
+            <a class="logo" href="index.html">NSchool</a>
+
+            <button class="nav-toggle" type="button"
+                    aria-label="Відкрити меню"
+                    aria-controls="site-nav-links"
+                    aria-expanded="false">
+                <span class="nav-toggle-bars" aria-hidden="true"></span>
+            </button>
+
+            <ul id="site-nav-links" class="nav-links">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="tutors.html">Репетитори</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+                <li><a href="profile.html" aria-current="page">Мій профіль</a></li>
+                <li><a href="login.html">Увійти</a></li>
+                <li><a href="register.html">Реєстрація</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="section">
+            <h1>Особистий кабінет учня</h1>
+
+            <div class="form-card">
+                <div class="avatar">U</div>
+
+                <h2>Особисті дані</h2>
+
+                <p>
+                    Демонстраційний макет профілю.
+                    Дані користувача будуть доступні
+                    після підключення авторизації.
+                </p>
+
+                <p><strong>ПІБ:</strong> Іванов Іван Іванович</p>
+                <p><strong>Email:</strong> student@example.com</p>
+                <p><strong>Статус:</strong> Учень</p>
+
+                <h3>Мої заняття</h3>
+
+                <p>Поки що немає запланованих занять.</p>
+
+                <a class="btn btn-gold" href="tutors.html">
+                    Обрати репетитора
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 NSchool</p>
+    </footer>
+</body>
+</html>

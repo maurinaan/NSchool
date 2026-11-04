@@ -1,0 +1,157 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --cherry: #68152f;
+    --cherry-dark: #431020;
+    --matcha: #b9d795;
+    --matcha-dark: #8cab6a;
+    --milk: #f5f1e8;
+    --paper: #fffdf8;
+    --ink: #2d2630;
+    --muted: #72676d;
+    --coral: #f2a58c;
+    --lilac: #d9cef1;
+    --line: #e6ddd2;
+    --shadow: 0 18px 45px rgba(67,16,32,.09);
+    --radius: 28px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--milk);
+    color: var(--ink);
+    font: 16px/1.65 'DM Sans', Arial, sans-serif;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1, h2, h3 {
+    font-family: Manrope, Arial, sans-serif;
+    line-height: 1.15;
+    letter-spacing: -.045em;
+}
+
+h1 {
+    font-size: clamp(2.4rem, 5vw, 4.8rem);
+}
+
+h2 {
+    font-size: clamp(1.7rem, 3vw, 3rem);
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--cherry);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--coral);
+    outline-offset: 4px;
+}
+
+main {
+    flex: 1;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin-inline: auto;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Таблиці */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--paper);
+}
+
+th, td {
+    padding: 12px 16px;
+    border: 1px solid var(--line);
+    text-align: left;
+}
+
+th {
+    background: var(--matcha);
+    color: var(--cherry-dark);
+}
+
+/* Валідація форм */
+
+input:user-invalid,
+textarea:user-invalid,
+select:user-invalid {
+    border-color: #b72d45;
+}
+
+input:user-valid:not([type=radio]),
+textarea:user-valid,
+select:user-valid {
+    border-color: #6b9654;
+}
+
+.form-card input:focus-visible,
+.form-card textarea:focus-visible {
+    outline: 3px solid var(--coral);
+    outline-offset: 2px;
+}
+
+.message.error,
+.choice-message.error {
+    color: #b72d45;
+}
+
+.message:not(:empty),
+.choice-message:not(:empty) {
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #f0f5e9;
+}
+
+.message.error:not(:empty),
+.choice-message.error:not(:empty) {
+    background: #fff0f0;
+}

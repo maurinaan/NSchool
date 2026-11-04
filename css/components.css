@@ -1,0 +1,656 @@
+/* Buttons */
+.btn,.tutor-button,.choice-confirm,.modal-button {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:48px;
+    padding:13px 24px;
+    border:0;
+    border-radius:100px;
+    font-weight:800;
+    letter-spacing:-.01em;
+    cursor:pointer;
+    transition:transform .22s,background .22s,box-shadow .22s;
+    text-align:center
+}
+
+.btn:hover,.tutor-button:hover,.choice-confirm:hover,.modal-button:hover {
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(67,16,32,.15)
+}
+
+.btn-blue,.choice-confirm {
+    background:var(--cherry);
+    color:white
+}
+
+.btn-gold {
+    background:var(--matcha);
+    color:var(--cherry-dark)
+}
+
+.btn-outline {
+    background:transparent;
+    color:var(--cherry);
+    border:2px solid var(--cherry)
+}
+
+/* Tutor cards */
+.tutors-section {
+    padding-top:85px;
+    padding-bottom:95px;
+    background:transparent
+}
+
+.tutors-section h1,.tutors-section h2 {
+    color:var(--cherry)
+}
+
+.tutors-container {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:24px;
+    width:min(1150px,100%);
+    margin:36px auto 0;
+    align-items:stretch
+}
+
+.tutor-item {
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    text-align:left;
+    min-width:0
+}
+
+.tutor-card {
+    flex:1;
+    background:var(--paper);
+    padding:13px 13px 22px;
+    border:1px solid var(--line);
+    border-radius:30px;
+    box-shadow:var(--shadow);
+    transition:transform .25s,box-shadow .25s
+}
+
+.tutor-card:hover {
+    transform:translateY(-6px);
+    box-shadow:0 24px 50px rgba(67,16,32,.14)
+}
+
+.tutor-image {
+    position:relative;
+    height:290px;
+    border-radius:21px;
+    overflow:hidden;
+    background:var(--lilac)
+}
+
+.tutor-item:nth-child(2) .tutor-image {
+    background:var(--matcha)
+}
+
+.tutor-item:nth-child(3) .tutor-image {
+    background:#f6d4c8
+}
+
+.tutor-image>img {
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center
+}
+
+.subject-label {
+    position:absolute;
+    left:14px;
+    bottom:14px;
+    right:auto;
+    padding:8px 14px;
+    border-radius:100px;
+    background:var(--paper);
+    font-size:.73rem;
+    font-weight:800;
+    letter-spacing:.05em;
+    color:var(--cherry)
+}
+
+.tutor-card h2,
+.tutor-card h3 {
+    margin: 21px 13px 14px;
+    font-size: 1.6rem;
+    color: var(--cherry-dark);
+}
+
+.tutor-info {
+    list-style:none;
+    padding:0 13px;
+    margin:0
+}
+
+.tutor-info li {
+    display:flex;
+    align-items:center;
+    gap:11px;
+    margin:11px 0;
+    color:var(--muted);
+    font-size:.9rem;
+    font-weight:600;
+    line-height:1.45
+}
+
+.tutor-info li img {
+    width:21px;
+    height:21px;
+    min-width:21px;
+    max-width:21px;
+    object-fit:contain;
+    flex-shrink:0
+}
+
+.tutor-info li span {
+    flex:1;
+    text-align:left
+}
+
+.tutor-button {
+    align-self:stretch;
+    margin-top:14px;
+    background:var(--cherry);
+    color:white
+}
+
+.tutor-item:nth-child(2) .tutor-button {
+    background:#76517d
+}
+
+.tutor-item:nth-child(3) .tutor-button {
+    background:#c76550
+}
+
+.tutors-page {
+    border-top:0
+}
+
+/* Auth, profile, contacts */
+.auth-page {
+    padding:80px 5%;
+    display:grid;
+    place-items:center;
+    background:radial-gradient(circle at 15% 25%,rgba(185,215,149,.55),transparent 35%),radial-gradient(circle at 85% 85%,rgba(217,206,241,.65),transparent 35%),var(--milk)
+}
+
+.form-card {
+    width:100%;
+    max-width:540px;
+    margin:15px auto;
+    padding:clamp(26px,5vw,48px);
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:34px;
+    box-shadow:var(--shadow);
+    text-align:center
+}
+
+.form-card h1,.form-card h2 {
+    color:var(--cherry)
+}
+
+.form-card form {
+    display:flex;
+    flex-direction:column;
+    text-align:left
+}
+
+.form-card label {
+    margin:15px 0 7px;
+    font-weight:800;
+    font-size:.9rem
+}
+
+.form-card input,.form-card select,.form-card textarea {
+    width:100%;
+    padding:14px 16px;
+    border:1.5px solid #d8ccc7;
+    border-radius:14px;
+    background:#fff;
+    color:var(--ink);
+    outline:none
+}
+
+.form-card input:focus,.form-card textarea:focus {
+    border-color:var(--cherry)
+}
+
+.form-card button {
+    margin-top:22px
+}
+
+.form-card p {
+    margin-top:16px
+}
+
+.message {
+    font-weight:700;
+    color:#426a33
+}
+
+.message.error {
+    color:#b72d45
+}
+
+.avatar {
+    width:92px;
+    height:92px;
+    display:grid;
+    place-items:center;
+    margin:0 auto 25px;
+    border-radius:28px;
+    background:var(--matcha);
+    color:var(--cherry);
+    font-size:2.5rem;
+    font-weight:800
+}
+
+
+/* ===== СУЧАСНА СТОРІНКА ВИБОРУ РЕПЕТИТОРА ===== */
+
+.choice-page {
+    background:
+        radial-gradient(circle at 5% 10%, #e0eacb 0%, transparent 30%),
+        radial-gradient(circle at 95% 90%, #f6d8cf 0%, transparent 30%),
+        #f5f1e8;
+
+    padding: 70px 6% 90px;
+    min-height: 85vh;
+}
+
+.choice-container {
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 330px minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+}
+
+/* Картка репетитора */
+
+.choice-left {
+    position: relative;
+}
+
+.teacher-profile {
+    background: #ffffff;
+    border: 1px solid #e9e3dc;
+    border-radius: 32px;
+    padding: 18px;
+
+    box-shadow: 0 16px 40px rgba(70, 30, 45, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.teacher-profile:hover {
+    transform: translateY(-5px);
+}
+
+.teacher-top {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.teacher-top img {
+    width: 100%;
+    height: 310px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border: none;
+    border-radius: 22px;
+}
+
+.teacher-tags {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.teacher-tags span {
+    flex: 1;
+    padding: 10px 12px;
+
+    background: #e3edcf;
+    color: #68152f;
+
+    border-radius: 14px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.teacher-subject {
+    background: #68152f;
+    color: #ffffff;
+
+    border-radius: 16px;
+    padding: 14px;
+
+    margin-top: 16px;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.teacher-price {
+    display: block;
+    width: fit-content;
+
+    margin: 12px auto 0;
+    padding: 10px 18px;
+
+    background: #68152f;
+    color: #bad797;
+
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.teacher-hashtag {
+    width: fit-content;
+    margin: 28px auto;
+
+    padding: 12px 25px;
+    border: 2px dashed #68152f;
+    border-radius: 50px;
+
+    color: #68152f;
+    font-size: 18px;
+    font-weight: 700;
+
+    transform: rotate(-5deg);
+}
+
+/* Опис репетитора */
+
+.choice-right {
+    min-width: 0;
+}
+
+.teacher-description {
+    background: #ffffff;
+    border: 1px solid #e9e3dc;
+    border-radius: 32px;
+
+    padding: 40px;
+    margin-bottom: 28px;
+
+    box-shadow: 0 16px 40px rgba(70, 30, 45, 0.06);
+}
+
+.teacher-description h1 {
+    color: #68152f;
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.15;
+
+    margin-bottom: 25px;
+}
+
+.teacher-description p {
+    color: #675b60;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+/* Форма вибору заняття */
+
+.choice-form {
+    background: #ffffff;
+    border: 1px solid #e9e3dc;
+    border-radius: 32px;
+
+    padding: 35px;
+    text-align: left;
+
+    box-shadow: 0 16px 40px rgba(70, 30, 45, 0.06);
+}
+
+.choice-form::before {
+    content: "Налаштуй своє заняття";
+    display: block;
+
+    margin-bottom: 25px;
+
+    color: #68152f;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.choice-row {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+
+    background: #f7f5f0;
+    border: 1px solid #e9e3dc;
+    border-radius: 22px;
+
+    padding: 20px;
+    margin-bottom: 16px;
+    min-width: 0;
+}
+
+.choice-row legend {
+    float: none;
+    position: static;
+
+    width: auto;
+    padding: 0 8px;
+
+    color: #68152f;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.choice-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 10px;
+
+    background: transparent;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.choice-option {
+    position: relative;
+    cursor: pointer;
+}
+
+.choice-option input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.choice-option span {
+    display: block;
+
+    background: #ffffff;
+    color: #68152f;
+
+    border: 1px solid #e5deda;
+    border-radius: 14px;
+
+    padding: 12px 20px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: all 0.2s ease;
+}
+
+.choice-option:hover span {
+    border-color: #68152f;
+    background: #f8edf0;
+}
+
+.choice-option input:checked + span {
+    background: #bad797;
+    color: #341e29;
+    border-color: #bad797;
+
+    box-shadow: 0 4px 12px rgba(120, 155, 85, 0.15);
+}
+
+.choice-option input:focus-visible + span {
+    outline: 3px solid #68152f;
+    outline-offset: 3px;
+}
+
+/* Кнопка підтвердження */
+
+.choice-confirm {
+    display: block;
+    width: 100%;
+
+    margin-top: 25px;
+    padding: 18px 25px;
+
+    background: #68152f;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 18px;
+
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.choice-confirm:hover {
+    background: #8b2447;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(104, 21, 47, 0.2);
+}
+
+.choice-confirm:active {
+    transform: translateY(0);
+}
+
+.choice-message {
+    margin-top: 16px;
+    color: #68152f;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Спливаюче вікно */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(30, 10, 20, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+    backdrop-filter: blur(5px);
+}
+
+/* Приховування вікна */
+.modal-overlay[hidden] {
+    display: none;
+}
+
+/* Основний блок */
+.modal-box {
+    background: #F0EDE4;
+    border-radius: 28px;
+    padding: 45px 50px;
+    width: 100%;
+    max-width: 440px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    animation: modalAppear 0.3s ease;
+}
+
+/* Заголовок */
+.modal-box h2 {
+    font-family: Manrope, sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    color: #68152f;
+    margin-bottom: 15px;
+}
+
+/* Текст */
+.modal-box p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #68152f;
+    margin-bottom: 28px;
+}
+
+/* Кнопка */
+.modal-button {
+    background: #BAD797;
+    color: #68152f;
+    border: none;
+    border-radius: 14px;
+    padding: 14px 35px;
+    font-family: Manrope, sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.modal-button:hover {
+    background: #68152f;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Анімація появи */
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Адаптація для телефону */
+@media (max-width: 480px) {
+    .modal-box {
+        padding: 30px 22px;
+    }
+
+    .modal-box h2 {
+        font-size: 23px;
+    }
+}

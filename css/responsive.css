@@ -1,0 +1,270 @@
+/* Планшети */
+
+@media (max-width: 980px) {
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: 0;
+    }
+
+    .hero-image {
+        max-width: 360px;
+    }
+
+    .school-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .tutors-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .choice-container {
+        grid-template-columns: 1fr;
+    }
+
+    .choice-left {
+        max-width: 400px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .navbar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+}
+
+/* Мобільні телефони */
+
+@media (max-width: 640px) {
+    .hero,
+    .about-school {
+        width: 94%;
+        border-radius: 27px;
+    }
+
+    .hero {
+        padding: 38px 25px 60px;
+    }
+
+    .hero h1 {
+        font-size: clamp(3.8rem, 15vw, 6rem);
+    }
+
+    .hero::after {
+        right: 20px;
+        font-size: 8px;
+    }
+
+    .about-school {
+        padding: 65px 22px;
+    }
+
+    .school-benefits {
+        gap: 13px;
+    }
+
+    .benefit {
+        padding: 23px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tutors-container {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .tutor-image {
+        height: 310px;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+
+    .choice-page {
+        padding: 40px 5%;
+    }
+
+    .choice-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .choice-row legend {
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .choice-options {
+        margin: 0 auto;
+    }
+
+    .nav-links {
+        gap: 5px 14px;
+    }
+
+    .nav-links a {
+        font-size: .8rem;
+    }
+
+    .form-card {
+        padding: 25px;
+    }
+
+    .teacher-description {
+        padding: 25px;
+    }
+}
+
+/* Сторінки репетиторів */
+
+@media (max-width: 900px) {
+    .choice-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .choice-left {
+        max-width: 420px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .teacher-description {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .choice-page {
+        padding: 30px 16px 60px;
+    }
+
+    .teacher-description,
+    .choice-form {
+        padding: 24px 20px;
+        border-radius: 24px;
+    }
+
+    .teacher-top img {
+        height: 270px;
+    }
+
+    .choice-row {
+        padding: 15px;
+    }
+
+    .choice-options {
+        gap: 8px;
+    }
+
+    .choice-option span {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+}
+
+/* Бургер-меню */
+
+@media (max-width: 850px) {
+    .navbar {
+        justify-content: space-between;
+        text-align: left;
+        gap: 12px;
+        padding: 14px 5%;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+        margin-left: auto;
+    }
+
+    .nav-links {
+        display: none;
+        flex-basis: 100%;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 12px 0 4px;
+        border-top: 1px solid var(--line);
+    }
+
+    .nav-links.is-open {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 12px 14px;
+        border-radius: 12px;
+    }
+
+    .nav-links li:last-child a {
+        text-align: center;
+    }
+
+    .choice-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Маленькі екрани */
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.65rem;
+    }
+
+    .hero {
+        padding: 32px 20px 55px;
+    }
+
+    .hero h1 {
+        font-size: clamp(3rem, 13vw, 4.5rem);
+    }
+
+    .hero-image {
+        max-width: 100%;
+    }
+
+    .choice-options {
+        justify-content: center;
+    }
+
+    .choice-option span {
+        padding: 11px 14px;
+    }
+
+    .form-card {
+        max-width: 100%;
+    }
+}
+
+/* Доступність: зменшення анімацій */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
