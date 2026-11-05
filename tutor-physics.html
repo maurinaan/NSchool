@@ -7,25 +7,20 @@
     <title>Фізика — NSchool</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile-menu.css">
 </head>
 
 <body>
     <!-- Шапка сайту -->
     <header>
         <nav class="navbar" aria-label="Головна навігація">
-            <a class="logo" href="index.html">NSchool</a>
+            <a class="logo" href="home-member.html">NSchool</a>
 
-            <button
-                class="nav-toggle"
-                type="button"
-                aria-label="Відкрити меню"
-                aria-controls="site-nav-links"
-                aria-expanded="false"
-            >
-                <span class="nav-toggle-bars" aria-hidden="true"></span>
-            </button>
-
-           <ul id="site-nav-links" class="nav-links">
+           <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Показати навігацію">
+            <label for="menu-toggle" class="menu-icon" aria-label="Відкрити або закрити меню">
+                <span></span><span></span><span></span>
+            </label>
+            <ul id="site-nav-links" class="nav-links">
                 <li><a href="home-member.html">Головна</a></li>
                 <li><a href="tutors.html">Репетитори</a></li>
                 <li><a href="contacts-member.html">Контакти</a></li>

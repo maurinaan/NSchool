@@ -1,0 +1,81 @@
+/* NSchool: мобільне меню без JavaScript */
+/* Підключається після style.css */
+
+/* Прихований checkbox для керування меню */
+.menu-checkbox {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+/* Іконка бургер-меню */
+.menu-icon {
+    display: none;
+    cursor: pointer;
+    color: #68152F;
+}
+
+/* Мобільна версія */
+@media (max-width: 850px) {
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .navbar .nav-toggle {
+        display: none !important;
+    }
+
+    .navbar .menu-icon {
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        margin-left: auto;
+        padding: 10px;
+        z-index: 5;
+    }
+
+    /* Три горизонтальні лінії */
+    .navbar .menu-icon span {
+        display: block;
+        width: 27px;
+        height: 3px;
+        border-radius: 3px;
+        background: currentColor;
+    }
+
+    /* Меню за замовчуванням приховане */
+    .navbar .nav-links {
+        display: none !important;
+        position: static !important;
+        flex-direction: column !important;
+        align-items: center;
+        width: 100% !important;
+        height: auto !important;
+        gap: 12px;
+        padding: 14px 0;
+    }
+
+    /* Відкриття меню після натискання */
+    .navbar .menu-checkbox:checked ~ .nav-links {
+        display: flex !important;
+    }
+
+    /* Виділення іконки під час навігації клавіатурою */
+    .navbar .menu-checkbox:focus-visible + .menu-icon {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
+}
+
+/* Комп'ютерна версія */
+@media (min-width: 851px) {
+
+    .navbar .nav-links {
+        display: flex !important;
+    }
+}
