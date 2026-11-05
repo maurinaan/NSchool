@@ -119,3 +119,56 @@ if (confirmation) {
     confirmation.addEventListener('input', validateMatch);
     password.addEventListener('input', validateMatch);
 }
+
+function isLoggedIn() {
+    return localStorage.getItem("nschool_logged_in") === "true";
+}
+
+function demoLogin() {
+    localStorage.setItem("nschool_logged_in", "true");
+    window.location.href = "profile.html";
+}
+
+function logout() {
+    localStorage.removeItem("nschool_logged_in");
+    window.location.href = "index.html";
+}
+
+function updateNavigation() {
+    const loggedIn = isLoggedIn();
+
+    document.querySelectorAll(".auth-only").forEach(element => {
+        element.hidden = !loggedIn;
+    });
+
+    document.querySelectorAll(".guest-only").forEach(element => {
+        element.hidden = loggedIn;
+    });
+}
+
+document.addEventListener("DOMContentLoaded", updateNavigation);
+
+document.addEventListener("DOMContentLoaded", function () {
+    const loginForm = document.getElementById("loginForm");
+    const registerForm = document.getElementById("registerForm");
+
+    if (loginForm) {
+        loginForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            if (loginForm.reportValidity()) {
+                demoLogin();
+            }
+        });
+    }
+
+    if (registerForm) {
+        registerForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            if (registerForm.reportValidity()) {
+                demoLogin();
+            }
+        });
+    }
+});

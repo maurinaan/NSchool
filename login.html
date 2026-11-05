@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Вхід — NSchool</title>
     <link rel="stylesheet" href="css/style.css">
-    <script defer src="js/script.js"></script>
 </head>
 <body>
     <header>
@@ -22,9 +21,7 @@
 
             <ul id="site-nav-links" class="nav-links">
                 <li><a href="index.html">Головна</a></li>
-                <li><a href="tutors.html">Репетитори</a></li>
                 <li><a href="contacts.html">Контакти</a></li>
-                <li><a href="profile.html">Мій профіль</a></li>
                 <li><a href="login.html" aria-current="page">Увійти</a></li>
                 <li><a href="register.html">Реєстрація</a></li>
             </ul>
@@ -35,7 +32,7 @@
         <section class="form-card">
             <h1>Вхід</h1>
 
-            <form id="login-form">
+            <form id="login-form" action="profile.html" method="get">
                 <label for="email">Електронна пошта:</label>
                 <input
                     type="email"

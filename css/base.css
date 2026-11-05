@@ -155,3 +155,7 @@ select:user-valid {
 .choice-message.error:not(:empty) {
     background: #fff0f0;
 }
+
+[hidden] {
+    display: none !important;
+}

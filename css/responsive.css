@@ -268,3 +268,22 @@
         animation: none !important;
     }
 }
+
+@media (max-width: 800px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links {
+        display: flex !important;
+        flex-wrap: wrap;
+        position: static !important;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .nav-toggle {
+        display: none !important;
+    }
+}
