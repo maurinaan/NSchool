@@ -1,5 +1,3 @@
-/* Планшети */
-
 @media (max-width: 980px) {
     .hero {
         grid-template-columns: 1fr;
@@ -42,8 +40,6 @@
         justify-content: center;
     }
 }
-
-/* Мобільні телефони */
 
 @media (max-width: 640px) {
     .hero,
@@ -128,8 +124,6 @@
     }
 }
 
-/* Сторінки репетиторів */
-
 @media (max-width: 900px) {
     .choice-container {
         grid-template-columns: 1fr;
@@ -176,7 +170,6 @@
     }
 }
 
-/* Бургер-меню */
 
 @media (max-width: 850px) {
     .navbar {
@@ -184,11 +177,6 @@
         text-align: left;
         gap: 12px;
         padding: 14px 5%;
-    }
-
-    .nav-toggle {
-        display: inline-flex;
-        margin-left: auto;
     }
 
     .nav-links {
@@ -200,10 +188,6 @@
         gap: 4px;
         padding: 12px 0 4px;
         border-top: 1px solid var(--line);
-    }
-
-    .nav-links.is-open {
-        display: flex;
     }
 
     .nav-links li {
@@ -224,8 +208,6 @@
         grid-template-columns: 1fr;
     }
 }
-
-/* Маленькі екрани */
 
 @media (max-width: 480px) {
     .logo {
@@ -257,8 +239,6 @@
     }
 }
 
-/* Доступність: зменшення анімацій */
-
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -266,59 +246,5 @@
         scroll-behavior: auto !important;
         transition: none !important;
         animation: none !important;
-    }
-}
-
-/* Бургер-меню без JavaScript */
-
-.menu-checkbox {
-    position: absolute;
-    opacity: 0;
-    width: 1px;
-    height: 1px;
-}
-
-.menu-icon {
-    display: none;
-    cursor: pointer;
-}
-
-@media (max-width: 800px) {
-    .navbar {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-    }
-
-    .menu-icon {
-        display: flex;
-        flex-direction: column;
-        gap: 5px;
-        margin-left: auto;
-    }
-
-    .menu-icon span {
-        display: block;
-        width: 26px;
-        height: 3px;
-        background: currentColor;
-        border-radius: 3px;
-    }
-
-    .nav-links {
-        display: none !important;
-        position: static !important;
-        width: 100%;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .menu-checkbox:checked ~ .nav-links {
-        display: flex !important;
-    }
-
-    .menu-checkbox:focus-visible + .menu-icon {
-        outline: 2px solid currentColor;
-        outline-offset: 4px;
     }
 }

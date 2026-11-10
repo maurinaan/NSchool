@@ -5,7 +5,6 @@
     --cherry: #68152f;
     --cherry-dark: #431020;
     --matcha: #b9d795;
-    --matcha-dark: #8cab6a;
     --milk: #f5f1e8;
     --paper: #fffdf8;
     --ink: #2d2630;
@@ -100,8 +99,6 @@ img {
     max-width: 100%;
 }
 
-/* Таблиці */
-
 table {
     width: 100%;
     border-collapse: collapse;
@@ -118,8 +115,6 @@ th {
     background: var(--matcha);
     color: var(--cherry-dark);
 }
-
-/* Валідація форм */
 
 input:user-invalid,
 textarea:user-invalid,

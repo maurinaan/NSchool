@@ -29,13 +29,6 @@
     color:var(--cherry-dark)
 }
 
-.btn-outline {
-    background:transparent;
-    color:var(--cherry);
-    border:2px solid var(--cherry)
-}
-
-/* Tutor cards */
 .tutors-section {
     padding-top:85px;
     padding-bottom:95px;
@@ -169,11 +162,6 @@
     background:#c76550
 }
 
-.tutors-page {
-    border-top:0
-}
-
-/* Auth, profile, contacts */
 .auth-page {
     padding:80px 5%;
     display:grid;
@@ -236,10 +224,6 @@
     color:#426a33
 }
 
-.message.error {
-    color:#b72d45
-}
-
 .avatar {
     width:92px;
     height:92px;
@@ -252,9 +236,6 @@
     font-size:2.5rem;
     font-weight:800
 }
-
-
-/* ===== СУЧАСНА СТОРІНКА ВИБОРУ РЕПЕТИТОРА ===== */
 
 .choice-page {
     background:
@@ -275,8 +256,6 @@
     gap: 40px;
     align-items: start;
 }
-
-/* Картка репетитора */
 
 .choice-left {
     position: relative;
@@ -374,8 +353,6 @@
 
     transform: rotate(-5deg);
 }
-
-/* Опис репетитора */
 
 .choice-right {
     min-width: 0;
@@ -523,8 +500,6 @@
     outline-offset: 3px;
 }
 
-/* Кнопка підтвердження */
-
 .choice-confirm {
     display: block;
     width: 100%;
@@ -563,8 +538,6 @@
     font-weight: 600;
 }
 
-/* Спливаюче вікно */
-
 .modal-overlay {
     position: fixed;
     inset: 0;
@@ -577,12 +550,10 @@
     backdrop-filter: blur(5px);
 }
 
-/* Приховування вікна */
 .modal-overlay[hidden] {
     display: none;
 }
 
-/* Основний блок */
 .modal-box {
     background: #F0EDE4;
     border-radius: 28px;
@@ -594,7 +565,6 @@
     animation: modalAppear 0.3s ease;
 }
 
-/* Заголовок */
 .modal-box h2 {
     font-family: Manrope, sans-serif;
     font-size: 28px;
@@ -603,7 +573,6 @@
     margin-bottom: 15px;
 }
 
-/* Текст */
 .modal-box p {
     font-size: 16px;
     line-height: 1.6;
@@ -611,7 +580,6 @@
     margin-bottom: 28px;
 }
 
-/* Кнопка */
 .modal-button {
     background: #BAD797;
     color: #68152f;
@@ -631,7 +599,6 @@
     transform: translateY(-2px);
 }
 
-/* Анімація появи */
 @keyframes modalAppear {
     from {
         opacity: 0;
@@ -644,7 +611,6 @@
     }
 }
 
-/* Адаптація для телефону */
 @media (max-width: 480px) {
     .modal-box {
         padding: 30px 22px;
