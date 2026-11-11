@@ -148,12 +148,12 @@
     margin:0 10px 10px 0
 }
 
-.hero .btn-blue {
+.hero .btn-cherry {
     background:var(--cherry);
     color:white
 }
 
-.hero .btn-gold {
+.hero .btn-white {
     background:var(--paper);
     color:var(--cherry)
 }
@@ -200,7 +200,7 @@
     background:var(--paper)
 }
 
-.gold-line {
+.matcha-line {
     position:absolute;
     top:0;
     left:0;
