@@ -25,6 +25,10 @@
                 <li><a href="profile.html">Мій профіль</a></li>
                 <li><a href="index.html">Вийти</a></li>
             </ul>
+            <button id="theme-toggle" class="theme-toggle"
+                    type="button" aria-label="Увімкнути темну тему">
+                    ☾
+            </button>
         </nav>
     </header>
 
@@ -175,23 +179,9 @@
 
     <footer>
         <p>© 2026 NSchool</p>
+        <p id="current-date"></p>
     </footer>
 
-    <script>
-        const lessonForm = document.getElementById("lesson-form");
-        const modal = document.getElementById("success-modal");
-        const closeModal = document.getElementById("close-modal");
-
-        lessonForm.addEventListener("submit", function(event) {
-            event.preventDefault();
-
-            modal.hidden = false;
-            closeModal.focus();
-        });
-
-        closeModal.addEventListener("click", function() {
-            window.location.href = "profile.html";
-        });
-    </script>
+    <script src="js/main.js"></script>
 </body>
 </html>

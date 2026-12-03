@@ -25,6 +25,10 @@
                 <li><a href="login.html">Увійти</a></li>
                 <li><a href="register.html">Реєстрація</a></li>
             </ul>
+            <button id="theme-toggle" class="theme-toggle"
+            type="button" aria-label="Увімкнути темну тему">
+            ☾
+            </button>
         </nav>
     </header>
 
@@ -263,7 +267,26 @@
                 </article>
 
             </div>
+            <div class="more-info" hidden>
+                <p>
+                    У NSchool можна обрати репетитора,
+                    зручну мову викладання та формат занять.
+                </p>
+            </div>
         </section>
+
+    <div class="show-more-container">
+        <button id="show-more" class="btn btn-cherry show-more-btn"
+                type="button">
+                Показати більше
+            </button>
+    </div>
+    <div class="more-info" hidden>
+    <p>
+        У NSchool можна обрати репетитора,
+        зручну мову викладання та формат занять.
+    </p>
+    </div>
     </main>
 
     <footer>
@@ -271,6 +294,8 @@
         <p>Онлайн-школа репетиторів</p>
         <p>Контакти: nschool@gmail.com</p>
         <p>© 2026 NSchool. Усі права захищено.</p>
+        <p id="current-date"></p>
     </footer>
+    <script src="js/main.js"></script>
 </body>
 </html>

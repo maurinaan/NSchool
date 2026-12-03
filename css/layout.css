@@ -324,3 +324,33 @@ footer p {
     margin:5px 0;
     color:#f0dfe2
 }
+
+/* DARK THEME — НАВІГАЦІЯ */
+
+body.dark-theme .navbar {
+    background: #202020;
+    border-bottom: 1px solid #444444;
+}
+
+body.dark-theme .logo {
+    color: #C8E5A8;
+}
+
+body.dark-theme .nav-links a {
+    color: #FFFFFF;
+}
+
+body.dark-theme .nav-links a:hover,
+body.dark-theme .nav-links a[aria-current="page"] {
+    color: #C8E5A8;
+}
+
+body.dark-theme .nav-links li:last-child a {
+    background: #A94F6B;
+    color: #FFFFFF;
+}
+
+body.dark-theme .nav-links li:last-child a:hover {
+    background: #C9788E;
+    color: #FFFFFF;
+}
