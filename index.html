@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>NSchool — Головна</title>
 
     <link rel="stylesheet" href="css/style.css">
@@ -12,29 +13,62 @@
 <body>
     <header>
         <nav class="navbar" aria-label="Головна навігація">
+
             <a class="logo" href="index.html">NSchool</a>
 
-            <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Показати навігацію">
+            <input
+                type="checkbox"
+                id="menu-toggle"
+                class="menu-checkbox"
+                aria-label="Показати навігацію"
+            >
+
             <label for="menu-toggle" class="menu-icon">
-                <span></span><span></span><span></span>
+                <span></span>
+                <span></span>
+                <span></span>
             </label>
 
             <ul id="site-nav-links" class="nav-links">
-                <li><a href="index.html">Головна</a></li>
-                <li><a href="contacts.html">Контакти</a></li>
-                <li><a href="login.html">Увійти</a></li>
-                <li><a href="register.html">Реєстрація</a></li>
+
+                <li>
+                    <a href="index.html" aria-current="page">
+                        Головна
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacts.html">Контакти</a>
+                </li>
+
+                <li>
+                    <a href="login.html">Увійти</a>
+                </li>
+
+                <li>
+                    <a href="register.html">Реєстрація</a>
+                </li>
+
             </ul>
-            <button id="theme-toggle" class="theme-toggle"
-            type="button" aria-label="Увімкнути темну тему">
-            ☾
+
+            <button
+                id="theme-toggle"
+                class="theme-toggle"
+                type="button"
+                aria-label="Увімкнути темну тему"
+            >
+                ☾
             </button>
+
         </nav>
     </header>
 
     <main>
+
         <section class="hero">
+
             <div class="hero-text">
+
                 <h1>NSchool</h1>
 
                 <h2>Місце початку твоєї якісної освіти</h2>
@@ -46,6 +80,7 @@
                 <a class="btn btn-white" href="register.html">
                     <span>Зареєструватися</span>
                 </a>
+
             </div>
 
             <img
@@ -53,12 +88,15 @@
                 src="images/logo.png"
                 alt="Логотип онлайн-школи NSchool"
             >
+
         </section>
 
         <div class="about-school">
+
             <div class="matcha-line"></div>
 
             <div class="school-description">
+
                 <p>
                     NSchool – це сучасна онлайн-школа, яка допомагає
                     учням знайти викладача для індивідуальних або
@@ -71,17 +109,21 @@
                     під час уроків не лише як мову викладання,
                     а й для додаткової мовної практики.
                 </p>
+
             </div>
 
             <div class="school-benefits">
 
                 <div class="benefit">
+
                     <div class="benefit-icon">
+
                         <img
                             src="images/microphone.png"
                             alt="Мікрофон"
                             loading="lazy"
                         >
+
                     </div>
 
                     <p>
@@ -89,15 +131,19 @@
                         на платформі Zoom за допомогою різних
                         вебресурсів.
                     </p>
+
                 </div>
 
                 <div class="benefit">
+
                     <div class="benefit-icon">
+
                         <img
                             src="images/book.png"
                             alt="Книжка"
                             loading="lazy"
                         >
+
                     </div>
 
                     <p>
@@ -105,42 +151,56 @@
                         заповнюємо прогалини у темах,
                         пояснюємо складне — просто.
                     </p>
+
                 </div>
 
                 <div class="benefit">
+
                     <div class="benefit-icon">
+
                         <img
                             src="images/message.png"
                             alt="Повідомлення"
                             loading="lazy"
                         >
+
                     </div>
 
                     <p>
                         Підтримуємо дружню атмосферу.
                         На зв'язку 24/7, завжди готові допомогти.
                     </p>
+
                 </div>
+
             </div>
 
             <div class="school-bottom">
+
                 <p>
                     NSchool є зручною платформою, яка поєднує
                     учнів, що прагнуть здобути якісну освіту,
                     та викладачів, які готові цю освіту надати.
                 </p>
+
             </div>
+
         </div>
 
         <section class="section tutors-section">
+
             <h2>Наші репетитори</h2>
 
             <div class="tutors-container">
 
+                <!-- Репетитор з математики -->
+
                 <article class="tutor-item">
+
                     <div class="tutor-card">
 
                         <div class="tutor-image">
+
                             <img
                                 src="images/M.png"
                                 alt="Анастасія — репетитор з математики"
@@ -150,11 +210,13 @@
                             <span class="subject-label math-label">
                                 МАТЕМАТИКА
                             </span>
+
                         </div>
 
                         <h3>Анастасія</h3>
 
                         <ul class="tutor-info">
+
                             <li>
                                 <img src="images/job.png" alt="">
                                 <span>Більше 2 років досвіду</span>
@@ -169,7 +231,9 @@
                                 <img src="images/money.png" alt="">
                                 <span>400 грн/год</span>
                             </li>
+
                         </ul>
+
                     </div>
 
                     <a
@@ -178,12 +242,17 @@
                     >
                         ХОЧУ ЗАЙМАТИСЯ
                     </a>
+
                 </article>
 
+                <!-- Репетитор з англійської мови -->
+
                 <article class="tutor-item">
+
                     <div class="tutor-card">
 
                         <div class="tutor-image">
+
                             <img
                                 src="images/EN.png"
                                 alt="Анастасія — репетитор з англійської"
@@ -193,11 +262,13 @@
                             <span class="subject-label english-label">
                                 АНГЛІЙСЬКА
                             </span>
+
                         </div>
 
                         <h3>Анастасія</h3>
 
                         <ul class="tutor-info">
+
                             <li>
                                 <img src="images/job.png" alt="">
                                 <span>Більше 2 років досвіду</span>
@@ -212,7 +283,9 @@
                                 <img src="images/money.png" alt="">
                                 <span>350 грн/год</span>
                             </li>
+
                         </ul>
+
                     </div>
 
                     <a
@@ -221,12 +294,17 @@
                     >
                         ХОЧУ ЗАЙМАТИСЯ
                     </a>
+
                 </article>
 
+                <!-- Репетитор з фізики -->
+
                 <article class="tutor-item">
+
                     <div class="tutor-card">
 
                         <div class="tutor-image">
+
                             <img
                                 src="images/P.png"
                                 alt="Анастасія — репетитор з фізики"
@@ -236,11 +314,13 @@
                             <span class="subject-label physics-label">
                                 ФІЗИКА
                             </span>
+
                         </div>
 
                         <h3>Анастасія</h3>
 
                         <ul class="tutor-info">
+
                             <li>
                                 <img src="images/job.png" alt="">
                                 <span>Більше 2 років досвіду</span>
@@ -255,7 +335,9 @@
                                 <img src="images/money.png" alt="">
                                 <span>450 грн/год</span>
                             </li>
+
                         </ul>
+
                     </div>
 
                     <a
@@ -264,38 +346,58 @@
                     >
                         ХОЧУ ЗАЙМАТИСЯ
                     </a>
+
                 </article>
 
             </div>
-            <div class="more-info" hidden>
+
+            <!-- Акордеон -->
+
+            <div class="show-more-container">
+
+                <button
+                    id="show-more"
+                    class="btn btn-cherry show-more-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="more-info"
+                >
+                    Показати більше
+                </button>
+
+            </div>
+
+            <div
+                class="more-info"
+                id="more-info"
+                hidden
+            >
+
                 <p>
                     У NSchool можна обрати репетитора,
                     зручну мову викладання та формат занять.
                 </p>
+
             </div>
+
         </section>
 
-    <div class="show-more-container">
-        <button id="show-more" class="btn btn-cherry show-more-btn"
-                type="button">
-                Показати більше
-            </button>
-    </div>
-    <div class="more-info" hidden>
-    <p>
-        У NSchool можна обрати репетитора,
-        зручну мову викладання та формат занять.
-    </p>
-    </div>
     </main>
 
     <footer>
+
         <h3>NSchool</h3>
+
         <p>Онлайн-школа репетиторів</p>
+
         <p>Контакти: nschool@gmail.com</p>
+
         <p>© 2026 NSchool. Усі права захищено.</p>
+
         <p id="current-date"></p>
+
     </footer>
+
     <script src="js/main.js"></script>
 </body>
 </html>

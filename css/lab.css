@@ -1,0 +1,526 @@
+:root {
+    --error: #b72d45;
+    --success: #24603b;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-size: 1rem;
+    transition: background-color .3s, color .3s;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Сумісність зі старими HTML-сторінками */
+
+.btn-blue {
+    background: #68152f;
+    color: #fff;
+}
+
+.btn-gold {
+    background: var(--matcha);
+    color: #431020;
+}
+
+.btn-white {
+    background: var(--paper);
+    color: var(--cherry);
+}
+
+.gold-line {
+    background: var(--matcha);
+    height: 4px;
+}
+
+/* Кнопка перемикання теми */
+
+.theme-toggle {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--paper);
+    color: var(--cherry);
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: background .3s, color .3s;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.05);
+}
+
+/* Динамічний текст */
+
+.js-info {
+    margin: 20px auto;
+    padding: 15px;
+    text-align: center;
+    color: var(--muted);
+    font-size: .95rem;
+}
+
+.more-info {
+    margin-top: 18px;
+    line-height: 1.7;
+    color: var(--ink);
+}
+
+#show-more {
+    margin-top: 12px;
+}
+
+#current-date {
+    margin-top: 10px;
+    font-size: .9rem;
+}
+
+/* Підсвітка навігації через JavaScript */
+
+.nav-links a.js-hover {
+    color: var(--cherry);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    transition: color .3s;
+}
+
+.nav-links li:last-child a.js-hover {
+    color: var(--matcha);
+}
+
+/* Валідація */
+
+.error-message {
+    display: block;
+    color: var(--error);
+    font-size: .875rem;
+    margin: 4px 0 12px;
+}
+
+.error-message:empty {
+    display: none;
+}
+
+.form-card .is-invalid {
+    border: 2px solid var(--error) !important;
+}
+
+.message {
+    font-size: .95rem;
+    color: var(--success);
+}
+
+.message:empty {
+    display: none;
+}
+
+.message:not(:empty) {
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: #edf4e6;
+}
+
+.message.error {
+    color: var(--error);
+    background: #fff0f0;
+}
+
+/* ==================================
+   ТЕМНА ТЕМА
+   ================================== */
+
+body.dark-theme {
+    color-scheme: dark;
+
+    --milk: #18191c;
+    --paper: #27292d;
+    --ink: #d5d7dc;
+    --muted: #b5b8c0;
+
+    --cherry: #efa1ba;
+    --cherry-dark: #e4a9bd;
+
+    --matcha: #b9d795;
+    --coral: #e6a18d;
+    --lilac: #a49ab9;
+
+    --line: #50535b;
+    --shadow: 0 18px 45px rgba(0, 0, 0, .25);
+
+    --error: #ff9aa8;
+    --success: #c4e3a7;
+
+    --dark-button: #68152f;
+    --dark-field: #33353b;
+
+    /* Сумісність зі старими змінними */
+
+    --blue: #efa1ba;
+    --gold: #b9d795;
+    --cream: #18191c;
+    --white: #27292d;
+    --text: #d5d7dc;
+    --coconut: #18191c;
+    --soft-border: #50535b;
+
+    background: var(--milk);
+    color: var(--ink);
+}
+
+/* Основні секції */
+
+body.dark-theme main,
+.dark-theme .container,
+.dark-theme .section,
+.dark-theme .auth-page,
+.dark-theme .choice-page,
+.dark-theme .tutors-section,
+.dark-theme .tutors-page {
+    background: var(--milk);
+    color: var(--ink);
+}
+
+/* Заголовки */
+
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme h3,
+.dark-theme .hero h1,
+.dark-theme .hero h2,
+.dark-theme .section h1,
+.dark-theme .section h2,
+.dark-theme .form-card h1,
+.dark-theme .tutor-card h3,
+.dark-theme .teacher-description h1,
+.dark-theme .modal-box h2 {
+    color: var(--cherry);
+}
+
+/* Основний текст */
+
+.dark-theme p,
+.dark-theme label,
+.dark-theme .school-description p,
+.dark-theme .benefit p,
+.dark-theme .tutor-info li,
+.dark-theme .teacher-description p,
+.dark-theme .modal-box p {
+    color: var(--ink);
+}
+
+.dark-theme a {
+    color: var(--cherry);
+}
+
+/* Навігація */
+
+.dark-theme .navbar,
+.dark-theme .nav-links {
+    background: var(--paper);
+    border-color: var(--line);
+}
+
+.dark-theme .logo {
+    color: var(--cherry);
+}
+
+.dark-theme .logo::before {
+    background: var(--matcha);
+    color: #292c24;
+}
+
+.dark-theme .nav-links a {
+    color: var(--ink);
+}
+
+.dark-theme .nav-links a[aria-current="page"],
+.dark-theme .nav-links a.js-hover {
+    color: var(--cherry);
+}
+
+.dark-theme .nav-links li:last-child a {
+    background: var(--dark-button);
+    color: #f0dce3;
+}
+
+.dark-theme .nav-links li:last-child a:hover,
+.dark-theme .nav-links li:last-child a.js-hover {
+    background: #85304e;
+    color: #f0dce3;
+}
+
+.dark-theme .menu-icon {
+    color: var(--ink);
+}
+
+.dark-theme .menu-icon span {
+    background: var(--ink);
+}
+
+/* Головна сторінка */
+
+.dark-theme .hero,
+.dark-theme .about-school,
+.dark-theme .school-description,
+.dark-theme .benefit,
+.dark-theme .benefit:nth-child(n) {
+    background: var(--paper);
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+.dark-theme .hero-text::before,
+.dark-theme .hero::after {
+    color: var(--cherry);
+    border-color: var(--cherry);
+}
+
+.dark-theme .hero::before {
+    border-color: rgba(239, 161, 186, .15);
+}
+
+.dark-theme .benefit-icon {
+    background: #a6bd8b;
+}
+
+.dark-theme .school-bottom {
+    background: #333039;
+    color: var(--ink);
+}
+
+.dark-theme .school-bottom p {
+    color: var(--ink);
+}
+
+/* Картки репетиторів */
+
+.dark-theme .tutor-card,
+.dark-theme .teacher-profile,
+.dark-theme .teacher-description,
+.dark-theme .choice-form {
+    background: var(--paper);
+    color: var(--ink);
+    border-color: var(--line);
+    box-shadow: var(--shadow);
+}
+
+.dark-theme .subject-label {
+    background: #33353b;
+    color: var(--cherry);
+}
+
+.dark-theme .teacher-hashtag {
+    color: var(--cherry);
+    border-color: var(--line);
+}
+
+.dark-theme .teacher-tags span {
+    background: var(--matcha);
+    color: #292c24;
+}
+
+.dark-theme .teacher-subject,
+.dark-theme .teacher-price {
+    background: var(--dark-button);
+    color: #f0dce3;
+}
+
+/* Бордові кнопки */
+
+.dark-theme .btn-blue,
+.dark-theme .btn-cherry,
+.dark-theme .hero .btn-cherry,
+.dark-theme .choice-confirm,
+.dark-theme .tutor-button,
+.dark-theme .tutor-item:nth-child(n) .tutor-button {
+    background: var(--dark-button);
+    color: #f0dce3;
+    border-color: #aa5575;
+}
+
+.dark-theme .btn-blue:hover,
+.dark-theme .btn-cherry:hover,
+.dark-theme .choice-confirm:hover,
+.dark-theme .tutor-button:hover {
+    background: #85304e;
+    color: #f0dce3;
+}
+
+/* Зелені кнопки */
+
+.dark-theme .btn-gold,
+.dark-theme .btn-matcha,
+.dark-theme .modal-button {
+    background: var(--matcha);
+    color: #292c24;
+    border-color: var(--matcha);
+}
+
+.dark-theme .btn-gold:hover,
+.dark-theme .btn-matcha:hover,
+.dark-theme .modal-button:hover {
+    background: #c5dfa6;
+    color: #292c24;
+}
+
+/* Замість білих кнопок — сірі */
+
+.dark-theme .btn-white,
+.dark-theme .btn-outline {
+    background: #393b42;
+    color: var(--ink);
+    border: 1px solid var(--line);
+}
+
+/* Форми */
+
+.dark-theme .form-card,
+.dark-theme .modal-box {
+    background: var(--paper);
+    color: var(--ink);
+    border-color: var(--line);
+    box-shadow: var(--shadow);
+}
+
+.dark-theme .form-card input,
+.dark-theme .form-card textarea,
+.dark-theme .form-card select {
+    background: var(--dark-field);
+    color: var(--ink);
+    border: 1px solid #70757e;
+}
+
+.dark-theme input::placeholder,
+.dark-theme textarea::placeholder {
+    color: var(--muted);
+}
+
+.dark-theme .form-card input:focus,
+.dark-theme .form-card textarea:focus {
+    border-color: var(--cherry);
+}
+
+.dark-theme .form-card .is-invalid {
+    border: 2px solid var(--error) !important;
+}
+
+/* Вибір мови та класу */
+
+.dark-theme .choice-row,
+.dark-theme .choice-options {
+    background: var(--dark-field);
+    border-color: var(--line);
+}
+
+.dark-theme .choice-row legend,
+.dark-theme .choice-form::before {
+    color: var(--cherry);
+}
+
+.dark-theme .choice-option span {
+    background: #41434a;
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+.dark-theme .choice-option input:checked + span {
+    background: var(--matcha);
+    color: #292c24;
+}
+
+.dark-theme .choice-option:hover span {
+    border-color: var(--cherry);
+}
+
+/* Профіль і таблиці */
+
+.dark-theme .avatar {
+    background: var(--matcha);
+    color: #292c24;
+}
+
+.dark-theme table,
+.dark-theme td {
+    background: var(--paper);
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+.dark-theme th {
+    background: #41483b;
+    color: #d3e6bf;
+    border-color: var(--line);
+}
+
+/* Повідомлення */
+
+.dark-theme .message:not(:empty),
+.dark-theme .choice-message:not(:empty) {
+    background: #293728;
+    color: var(--success);
+}
+
+.dark-theme .error-message,
+.dark-theme .message.error,
+.dark-theme .choice-message.error {
+    color: var(--error);
+}
+
+.dark-theme .message.error:not(:empty),
+.dark-theme .choice-message.error:not(:empty) {
+    background: #44282e;
+}
+
+/* Модальне вікно */
+
+.dark-theme .modal-overlay {
+    background: rgba(0, 0, 0, .75);
+}
+
+/* Футер */
+
+.dark-theme footer {
+    background: #202126;
+    color: var(--ink);
+}
+
+.dark-theme footer h3 {
+    color: var(--cherry);
+}
+
+.dark-theme footer p,
+.dark-theme #current-date,
+.dark-theme .js-info {
+    color: var(--muted);
+}
+
+/* Фокус клавіатури */
+
+.dark-theme a:focus-visible,
+.dark-theme button:focus-visible,
+.dark-theme input:focus-visible,
+.dark-theme textarea:focus-visible {
+    outline: 3px solid var(--cherry);
+    outline-offset: 3px;
+}
+
+/* Мобільна версія */
+
+@media (max-width: 850px) {
+    .theme-toggle {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+}

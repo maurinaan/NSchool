@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Вибір репетитора — NSchool</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="./js/main.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar" aria-label="Головна навігація">
+
+            <a class="logo" href="home-member.html">
+                NSchool
+            </a>
+
+            <input type="checkbox"
+                   id="menu-toggle"
+                   class="menu-checkbox"
+                   aria-label="Показати навігацію">
+
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="home-member.html">Головна</a>
+                </li>
+
+                <li>
+                    <a href="tutors.html">Репетитори</a>
+                </li>
+
+                <li>
+                    <a href="contacts-member.html">Контакти</a>
+                </li>
+
+                <li>
+                    <a href="profile.html">Мій профіль</a>
+                </li>
+
+                <li>
+                    <a href="index.html">Вийти</a>
+                </li>
+
+            </ul>
+
+            <button id="theme-toggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Увімкнути темну тему">
+                ☾
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- Дані репетитора з математики -->
+
+    <template id="tutor-math">
+
+        <span class="data-name">Анастасія</span>
+
+        <span class="data-age">19 років</span>
+
+        <span class="data-subject">Математика</span>
+
+        <span class="data-price">400 грн/год</span>
+
+        <span class="data-hashtag">#Не зубри. Мисли.</span>
+
+        <img class="data-photo"
+             src="images/M.png"
+             alt="Репетитор з математики">
+
+        <p class="data-description">
+
+            Привіт! Мене звати Анастасія.
+            Я допоможу тобі розібратися з математикою,
+            підготуватися до контрольних робіт та НМТ.
+            Ми будемо розв'язувати цікаві завдання,
+            пояснювати складні теми простими словами.
+
+        </p>
+
+    </template>
+
+
+    <!-- Дані репетитора з англійської мови -->
+
+    <template id="tutor-english">
+
+        <span class="data-name">Анастасія</span>
+
+        <span class="data-age">19 років</span>
+
+        <span class="data-subject">Англійська мова</span>
+
+        <span class="data-price">350 грн/год</span>
+
+        <span class="data-hashtag">#grrrmondays</span>
+
+        <img class="data-photo"
+             src="images/EN.png"
+             alt="Репетитор з англійської мови">
+
+        <p class="data-description">
+
+            Привіт! Hello! 👋 Мене звати Анастасія.
+            Я буду твоїм репетитором-другом з англійської.
+            Разом ми навчимося розуміти складні теми,
+            підготуємося до контрольних,
+            розберемо домашні завдання та
+            покращимо свої знання.
+
+        </p>
+
+    </template>
+
+
+    <!-- Дані репетитора з фізики -->
+
+    <template id="tutor-physics">
+
+        <span class="data-name">Анастасія</span>
+
+        <span class="data-age">19 років</span>
+
+        <span class="data-subject">Фізика</span>
+
+        <span class="data-price">450 грн/год</span>
+
+        <span class="data-hashtag">
+            #Фізика — це мова Всесвіту
+        </span>
+
+        <img class="data-photo"
+             src="images/P.png"
+             alt="Репетитор з фізики">
+
+        <p class="data-description">
+
+            Привіт! Мене звати Анастасія.
+            Я допоможу тобі зрозуміти фізику,
+            навчитися розв'язувати задачі
+            та застосовувати формули.
+            Разом ми зробимо складні теми зрозумілими!
+
+        </p>
+
+    </template>
+
+
+    <main class="choice-page">
+
+        <div class="choice-container">
+
+            <!-- Ліва частина -->
+
+            <aside class="choice-left">
+
+                <div class="teacher-profile">
+
+                    <div class="teacher-top">
+
+                        <img id="teacher-photo"
+                             src="images/EN.png"
+                             alt="Фото обраного репетитора">
+
+                        <div class="teacher-tags">
+
+                            <span id="teacher-name">
+                                Анастасія
+                            </span>
+
+                            <span id="teacher-age">
+                                19 років
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="teacher-subject"
+                         id="teacher-subject">
+                        Англійська мова
+                    </div>
+
+                    <div class="teacher-price"
+                         id="teacher-price">
+                        350 грн/год
+                    </div>
+
+                </div>
+
+                <div class="teacher-hashtag"
+                     id="teacher-hashtag">
+                    #grrrmondays
+                </div>
+
+            </aside>
+
+
+            <!-- Права частина -->
+
+            <section class="choice-right">
+
+                <article class="teacher-description">
+
+                    <h1 id="teacher-heading">
+                        Привіт! Hello! 👋
+                    </h1>
+
+                    <p id="teacher-description">
+
+                        Мене звати Анастасія.
+                        Я буду твоїм репетитором-другом
+                        з англійської мови.
+                        Разом ми навчимося розуміти
+                        складні теми та покращимо знання.
+
+                    </p>
+
+                    <p>
+
+                        Заняття проходять у Zoom із
+                        використанням інтерактивних ресурсів.
+                        Навчання буде без нудних уроків,
+                        а з цікавими завданнями!
+
+                    </p>
+
+                </article>
+
+
+                <!-- Форма вибору занять -->
+
+                <form id="lesson-form" class="choice-form">
+
+                    <fieldset class="choice-row">
+
+                        <legend>
+                            Оберіть мову викладання
+                        </legend>
+
+                        <div class="choice-options">
+
+                            <label class="choice-option">
+
+                                <input type="radio"
+                                       name="language"
+                                       value="Українська"
+                                       required>
+
+                                <span>Українська</span>
+
+                            </label>
+
+                            <label class="choice-option">
+
+                                <input type="radio"
+                                       name="language"
+                                       value="Англійська">
+
+                                <span>Англійська</span>
+
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+
+                    <fieldset class="choice-row">
+
+                        <legend>
+                            Оберіть клас
+                        </legend>
+
+                        <div class="choice-options">
+
+                            <label class="choice-option">
+
+                                <input type="radio"
+                                       name="grade"
+                                       value="1–4 клас"
+                                       required>
+
+                                <span>1–4 клас</span>
+
+                            </label>
+
+                            <label class="choice-option">
+
+                                <input type="radio"
+                                       name="grade"
+                                       value="5–9 клас">
+
+                                <span>5–9 клас</span>
+
+                            </label>
+
+                            <label class="choice-option">
+
+                                <input type="radio"
+                                       name="grade"
+                                       value="10–11 клас">
+
+                                <span>10–11 клас</span>
+
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+
+                    <button type="submit"
+                            class="choice-confirm">
+                        ПІДТВЕРДИТИ
+                    </button>
+
+                    <p id="lesson-message"
+                       class="choice-message"
+                       role="status"
+                       aria-live="polite"></p>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- Модальне вікно -->
+
+    <div id="success-modal"
+         class="modal-overlay"
+         hidden>
+
+        <div class="modal-box"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="modal-title"
+             aria-describedby="modal-description">
+
+            <h2 id="modal-title">
+                ЗАЯВКУ СФОРМОВАНО!
+            </h2>
+
+            <p id="modal-description">
+                Ви успішно обрали репетитора.
+                Це демонстраційний запис на заняття.
+            </p>
+
+            <button id="close-modal"
+                    class="modal-button"
+                    type="button">
+                Зрозуміло
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+
+        <p>© 2026 NSchool</p>
+
+        <p id="current-date"></p>
+
+    </footer>
+
+
+    <script>
+
+        // Отримання обраного предмета з URL
+
+        const params = new URLSearchParams(
+            window.location.search
+        );
+
+        const allowedSubjects = [
+            "math",
+            "english",
+            "physics"
+        ];
+
+        const selectedSubject = params.get("subject");
+
+        const subject = allowedSubjects.includes(selectedSubject)
+            ? selectedSubject
+            : "english";
+
+
+        // Отримання даних репетитора
+
+        const template = document.getElementById(
+            "tutor-" + subject
+        );
+
+        if (template) {
+
+            const data = template.content;
+
+            document.getElementById(
+                "teacher-name"
+            ).textContent =
+                data.querySelector(".data-name")
+                    .textContent.trim();
+
+            document.getElementById(
+                "teacher-age"
+            ).textContent =
+                data.querySelector(".data-age")
+                    .textContent.trim();
+
+            document.getElementById(
+                "teacher-subject"
+            ).textContent =
+                data.querySelector(".data-subject")
+                    .textContent.trim();
+
+            document.getElementById(
+                "teacher-price"
+            ).textContent =
+                data.querySelector(".data-price")
+                    .textContent.trim();
+
+            document.getElementById(
+                "teacher-description"
+            ).textContent =
+                data.querySelector(".data-description")
+                    .textContent.trim();
+
+            document.getElementById(
+                "teacher-hashtag"
+            ).textContent =
+                data.querySelector(".data-hashtag")
+                    .textContent.trim();
+
+
+            // Зміна фотографії
+
+            const photo =
+                document.getElementById("teacher-photo");
+
+            const photoData =
+                data.querySelector(".data-photo");
+
+            photo.src = photoData.getAttribute("src");
+
+            photo.alt = photoData.alt;
+
+
+            // Заголовок залежно від предмета
+
+            document.getElementById(
+                "teacher-heading"
+            ).textContent =
+                subject === "english"
+                    ? "Привіт! Hello! 👋"
+                    : "Привіт!";
+
+        }
+
+
+        // Обробка форми
+
+        const choiceForm =
+            document.getElementById("lesson-form");
+
+        const successModal =
+            document.getElementById("success-modal");
+
+        const closeButton =
+            document.getElementById("close-modal");
+
+        const lessonMessage =
+            document.getElementById("lesson-message");
+
+
+        choiceForm.addEventListener(
+            "submit",
+            function (event) {
+
+                event.preventDefault();
+
+                const language = choiceForm.querySelector(
+                    'input[name="language"]:checked'
+                );
+
+                const grade = choiceForm.querySelector(
+                    'input[name="grade"]:checked'
+                );
+
+                lessonMessage.textContent = "";
+
+                lessonMessage.classList.remove("error");
+
+
+                if (!language || !grade) {
+
+                    lessonMessage.textContent =
+                        "Будь ласка, оберіть мову та клас.";
+
+                    lessonMessage.classList.add("error");
+
+                    return;
+
+                }
+
+
+                // Виведення даних у консоль
+
+                console.log({
+
+                    tutor: document.getElementById(
+                        "teacher-name"
+                    ).textContent.trim(),
+
+                    subject: document.getElementById(
+                        "teacher-subject"
+                    ).textContent.trim(),
+
+                    language: language.value,
+
+                    grade: grade.value
+
+                });
+
+
+                // Відкриття модального вікна
+
+                successModal.hidden = false;
+
+                closeButton.focus();
+
+            }
+        );
+
+
+        // Перехід до профілю
+
+        closeButton.addEventListener(
+            "click",
+            function () {
+
+                window.location.href = "profile.html";
+
+            }
+        );
+
+
+        // Закриття модального вікна клавішею Escape
+
+        document.addEventListener(
+            "keydown",
+            function (event) {
+
+                if (
+                    event.key === "Escape" &&
+                    !successModal.hidden
+                ) {
+
+                    successModal.hidden = true;
+
+                    choiceForm.querySelector(
+                        'button[type="submit"]'
+                    ).focus();
+
+                }
+
+            }
+        );
+
+    </script>
+
+</body>
+</html>
