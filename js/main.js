@@ -1,8 +1,4 @@
 document.addEventListener("DOMContentLoaded", function () {
-
-    // 1. Робота з DOM.
-    // Зміна стилів карток репетиторів.
-
     const tutors = document.querySelectorAll(".tutor-card");
 
     tutors.forEach(tutor => {
@@ -10,9 +6,6 @@ document.addEventListener("DOMContentLoaded", function () {
         tutor.style.borderRadius = "25px";
         tutor.style.borderColor = "var(--cherry)";
     });
-
-
-    // 2. Додавання нового елемента в main.
 
     const main = document.querySelector("main");
 
@@ -27,9 +20,6 @@ document.addEventListener("DOMContentLoaded", function () {
         main.append(info);
     }
 
-
-    // 3. Автоматичне відображення поточної дати.
-
     const dateElement =
         document.getElementById("current-date");
 
@@ -38,9 +28,6 @@ document.addEventListener("DOMContentLoaded", function () {
             "Сьогодні: " +
             new Date().toLocaleDateString("uk-UA");
     }
-
-
-    // 4. Акордеон «Показати більше».
 
     let showMore = document.getElementById("show-more");
 
@@ -51,8 +38,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const isHomePage =
         document.querySelector(".hero") !== null;
-
-    // Створення акордеона на головній сторінці учня.
 
     if (
         isHomePage &&
@@ -129,9 +114,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-
-    // 5. Перемикання світлої та темної тем.
-
     const themeButton =
         document.getElementById("theme-toggle");
 
@@ -165,8 +147,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 ? "Світла тема"
                 : "Темна тема";
         }
-
-        // LocalStorage — бонусне завдання.
 
         try {
             localStorage.setItem("theme", theme);
@@ -205,9 +185,6 @@ document.addEventListener("DOMContentLoaded", function () {
         );
     }
 
-
-    // 6. Підсвітка навігації через JavaScript.
-
     const navLinks =
         document.querySelectorAll(".nav-links a");
 
@@ -245,8 +222,6 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         );
 
-        // Закриття мобільного меню після вибору сторінки.
-
         link.addEventListener(
             "click",
             function () {
@@ -260,9 +235,6 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         );
     });
-
-
-    // 7. Зміна розміру шрифту клавішами.
 
     let fontSize = 16;
 
@@ -313,9 +285,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 fontSize + "px";
         }
     );
-
-
-    // 8. Допоміжні функції валідації.
 
     const emailPattern =
         /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -391,9 +360,6 @@ document.addEventListener("DOMContentLoaded", function () {
             isError
         );
     }
-
-
-    // 9. Контактна форма.
 
     const contactForm =
         document.getElementById("contact-form");
@@ -495,22 +461,16 @@ document.addEventListener("DOMContentLoaded", function () {
                         return;
                     }
 
-                    // Зчитування даних із форми.
-
                     const formData = {
                         name: name.value.trim(),
                         email: email.value.trim(),
                         message: message.value.trim()
                     };
 
-                    // Виведення даних у консоль.
-
                     console.log(
                         "Контактна форма:",
                         formData
                     );
-
-                    // Очищення форми після успіху.
 
                     contactForm.reset();
 
@@ -522,8 +482,6 @@ document.addEventListener("DOMContentLoaded", function () {
                     );
                 }
             );
-
-            // Перевірка під час виправлення помилки.
 
             fields.forEach(field => {
 
@@ -545,9 +503,6 @@ document.addEventListener("DOMContentLoaded", function () {
             });
         }
     }
-
-
-    // 10. Демонстраційна реєстрація.
 
     const registerForm =
         document.getElementById("register-form");
@@ -653,9 +608,6 @@ document.addEventListener("DOMContentLoaded", function () {
                     return;
                 }
 
-                // Демонстраційний перехід до профілю.
-                // Паролі не зберігаються і не передаються.
-
                 registerForm.reset();
 
                 window.location.href = "profile.html";
@@ -674,9 +626,6 @@ document.addEventListener("DOMContentLoaded", function () {
             );
         });
     }
-
-
-    // 11. Демонстраційна авторизація.
 
     const loginForm =
         document.getElementById("login-form");
@@ -743,8 +692,6 @@ document.addEventListener("DOMContentLoaded", function () {
                     return;
                 }
 
-                // Справжня авторизація потребує сервера.
-
                 loginForm.reset();
 
                 window.location.href = "profile.html";
@@ -763,9 +710,6 @@ document.addEventListener("DOMContentLoaded", function () {
             );
         });
     }
-
-
-    // 12. Запис до репетитора.
 
     const lessonForm =
         document.getElementById("lesson-form");
@@ -859,8 +803,6 @@ document.addEventListener("DOMContentLoaded", function () {
                     "Заявка на заняття:",
                     lessonData
                 );
-
-                // Демонстраційне підтвердження.
 
                 if (modalTitle) {
                     modalTitle.textContent =

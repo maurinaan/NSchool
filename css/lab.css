@@ -16,8 +16,6 @@ body {
     display: none !important;
 }
 
-/* Сумісність зі старими HTML-сторінками */
-
 .btn-blue {
     background: #68152f;
     color: #fff;
@@ -37,8 +35,6 @@ body {
     background: var(--matcha);
     height: 4px;
 }
-
-/* Кнопка перемикання теми */
 
 .theme-toggle {
     display: inline-flex;
@@ -60,8 +56,6 @@ body {
 .theme-toggle:hover {
     transform: scale(1.05);
 }
-
-/* Динамічний текст */
 
 .js-info {
     margin: 20px auto;
@@ -86,8 +80,6 @@ body {
     font-size: .9rem;
 }
 
-/* Підсвітка навігації через JavaScript */
-
 .nav-links a.js-hover {
     color: var(--cherry);
     text-decoration: underline;
@@ -98,8 +90,6 @@ body {
 .nav-links li:last-child a.js-hover {
     color: var(--matcha);
 }
-
-/* Валідація */
 
 .error-message {
     display: block;
@@ -136,10 +126,6 @@ body {
     background: #fff0f0;
 }
 
-/* ==================================
-   ТЕМНА ТЕМА
-   ================================== */
-
 body.dark-theme {
     color-scheme: dark;
 
@@ -164,8 +150,6 @@ body.dark-theme {
     --dark-button: #68152f;
     --dark-field: #33353b;
 
-    /* Сумісність зі старими змінними */
-
     --blue: #efa1ba;
     --gold: #b9d795;
     --cream: #18191c;
@@ -178,8 +162,6 @@ body.dark-theme {
     color: var(--ink);
 }
 
-/* Основні секції */
-
 body.dark-theme main,
 .dark-theme .container,
 .dark-theme .section,
@@ -190,8 +172,6 @@ body.dark-theme main,
     background: var(--milk);
     color: var(--ink);
 }
-
-/* Заголовки */
 
 .dark-theme h1,
 .dark-theme h2,
@@ -207,8 +187,6 @@ body.dark-theme main,
     color: var(--cherry);
 }
 
-/* Основний текст */
-
 .dark-theme p,
 .dark-theme label,
 .dark-theme .school-description p,
@@ -222,8 +200,6 @@ body.dark-theme main,
 .dark-theme a {
     color: var(--cherry);
 }
-
-/* Навігація */
 
 .dark-theme .navbar,
 .dark-theme .nav-links {
@@ -268,8 +244,6 @@ body.dark-theme main,
     background: var(--ink);
 }
 
-/* Головна сторінка */
-
 .dark-theme .hero,
 .dark-theme .about-school,
 .dark-theme .school-description,
@@ -303,8 +277,6 @@ body.dark-theme main,
     color: var(--ink);
 }
 
-/* Картки репетиторів */
-
 .dark-theme .tutor-card,
 .dark-theme .teacher-profile,
 .dark-theme .teacher-description,
@@ -336,8 +308,6 @@ body.dark-theme main,
     color: #f0dce3;
 }
 
-/* Бордові кнопки */
-
 .dark-theme .btn-blue,
 .dark-theme .btn-cherry,
 .dark-theme .hero .btn-cherry,
@@ -357,8 +327,6 @@ body.dark-theme main,
     color: #f0dce3;
 }
 
-/* Зелені кнопки */
-
 .dark-theme .btn-gold,
 .dark-theme .btn-matcha,
 .dark-theme .modal-button {
@@ -374,16 +342,12 @@ body.dark-theme main,
     color: #292c24;
 }
 
-/* Замість білих кнопок — сірі */
-
 .dark-theme .btn-white,
 .dark-theme .btn-outline {
     background: #393b42;
     color: var(--ink);
     border: 1px solid var(--line);
 }
-
-/* Форми */
 
 .dark-theme .form-card,
 .dark-theme .modal-box {
@@ -415,8 +379,6 @@ body.dark-theme main,
     border: 2px solid var(--error) !important;
 }
 
-/* Вибір мови та класу */
-
 .dark-theme .choice-row,
 .dark-theme .choice-options {
     background: var(--dark-field);
@@ -443,8 +405,6 @@ body.dark-theme main,
     border-color: var(--cherry);
 }
 
-/* Профіль і таблиці */
-
 .dark-theme .avatar {
     background: var(--matcha);
     color: #292c24;
@@ -463,8 +423,6 @@ body.dark-theme main,
     border-color: var(--line);
 }
 
-/* Повідомлення */
-
 .dark-theme .message:not(:empty),
 .dark-theme .choice-message:not(:empty) {
     background: #293728;
@@ -482,13 +440,9 @@ body.dark-theme main,
     background: #44282e;
 }
 
-/* Модальне вікно */
-
 .dark-theme .modal-overlay {
     background: rgba(0, 0, 0, .75);
 }
-
-/* Футер */
 
 .dark-theme footer {
     background: #202126;
@@ -505,8 +459,6 @@ body.dark-theme main,
     color: var(--muted);
 }
 
-/* Фокус клавіатури */
-
 .dark-theme a:focus-visible,
 .dark-theme button:focus-visible,
 .dark-theme input:focus-visible,
@@ -514,8 +466,6 @@ body.dark-theme main,
     outline: 3px solid var(--cherry);
     outline-offset: 3px;
 }
-
-/* Мобільна версія */
 
 @media (max-width: 850px) {
     .theme-toggle {

@@ -65,8 +65,6 @@
     </header>
 
 
-    <!-- Дані репетитора з математики -->
-
     <template id="tutor-math">
 
         <span class="data-name">Анастасія</span>
@@ -94,9 +92,6 @@
         </p>
 
     </template>
-
-
-    <!-- Дані репетитора з англійської мови -->
 
     <template id="tutor-english">
 
@@ -126,9 +121,6 @@
         </p>
 
     </template>
-
-
-    <!-- Дані репетитора з фізики -->
 
     <template id="tutor-physics">
 
@@ -164,8 +156,6 @@
     <main class="choice-page">
 
         <div class="choice-container">
-
-            <!-- Ліва частина -->
 
             <aside class="choice-left">
 
@@ -211,8 +201,6 @@
             </aside>
 
 
-            <!-- Права частина -->
-
             <section class="choice-right">
 
                 <article class="teacher-description">
@@ -241,9 +229,6 @@
                     </p>
 
                 </article>
-
-
-                <!-- Форма вибору занять -->
 
                 <form id="lesson-form" class="choice-form">
 
@@ -343,9 +328,6 @@
 
     </main>
 
-
-    <!-- Модальне вікно -->
-
     <div id="success-modal"
          class="modal-overlay"
          hidden>
@@ -387,8 +369,6 @@
 
     <script>
 
-        // Отримання обраного предмета з URL
-
         const params = new URLSearchParams(
             window.location.search
         );
@@ -404,9 +384,6 @@
         const subject = allowedSubjects.includes(selectedSubject)
             ? selectedSubject
             : "english";
-
-
-        // Отримання даних репетитора
 
         const template = document.getElementById(
             "tutor-" + subject
@@ -453,8 +430,6 @@
                     .textContent.trim();
 
 
-            // Зміна фотографії
-
             const photo =
                 document.getElementById("teacher-photo");
 
@@ -465,9 +440,6 @@
 
             photo.alt = photoData.alt;
 
-
-            // Заголовок залежно від предмета
-
             document.getElementById(
                 "teacher-heading"
             ).textContent =
@@ -476,9 +448,6 @@
                     : "Привіт!";
 
         }
-
-
-        // Обробка форми
 
         const choiceForm =
             document.getElementById("lesson-form");
@@ -523,9 +492,6 @@
 
                 }
 
-
-                // Виведення даних у консоль
-
                 console.log({
 
                     tutor: document.getElementById(
@@ -542,18 +508,12 @@
 
                 });
 
-
-                // Відкриття модального вікна
-
                 successModal.hidden = false;
 
                 closeButton.focus();
 
             }
         );
-
-
-        // Перехід до профілю
 
         closeButton.addEventListener(
             "click",
@@ -563,9 +523,6 @@
 
             }
         );
-
-
-        // Закриття модального вікна клавішею Escape
 
         document.addEventListener(
             "keydown",

@@ -629,7 +629,7 @@
     color: green;
     margin-top: 15px;
 }
-/* Вирівнювання меню праворуч */
+
 .nav-links {
     margin-left: auto;
     display: flex;
@@ -638,7 +638,6 @@
     gap: 25px;
 }
 
-/* Кругла кнопка зміни теми */
 .theme-toggle {
     width: 42px;
     height: 42px;
@@ -672,8 +671,6 @@ body.dark-theme .theme-toggle {
     font-size: 14px;
     margin-top: 12px;
 }
-
-/* DARK THEME — КАРТКИ РЕПЕТИТОРІВ */
 
 body.dark-theme .tutor-card {
     background: #292929;
@@ -714,8 +711,6 @@ body.dark-theme .tutors-section h1,
 body.dark-theme .tutors-section h2 {
     color: #C8E5A8;
 }
-
-/* DARK THEME — ВХІД І РЕЄСТРАЦІЯ */
 
 body.dark-theme .auth-page {
     background: #171717;
@@ -761,7 +756,6 @@ body.dark-theme .form-card textarea {
     font-size: 14px;
 }
 
-/* Темна тема — заголовки особистого кабінету */
 body.dark-theme .profile-section h1,
 body.dark-theme .profile-section h2,
 body.dark-theme .contacts-section h1,
@@ -769,9 +763,6 @@ body.dark-theme .contacts-section h2 {
     color: #D6E8C1;
 }
 
-/* Темна тема — сторінки репетиторів */
-
-/* Інформаційні блоки */
 body.dark-theme .tutor-details,
 body.dark-theme .tutor-description,
 body.dark-theme .lesson-info {
@@ -780,21 +771,18 @@ body.dark-theme .lesson-info {
     border-color: #505050;
 }
 
-/* Заголовки інформаційних блоків */
 body.dark-theme .tutor-details h2,
 body.dark-theme .tutor-description h2,
 body.dark-theme .lesson-info h2 {
     color: #D6E8C1;
 }
 
-/* Текст */
 body.dark-theme .tutor-details p,
 body.dark-theme .tutor-description p,
 body.dark-theme .lesson-info p {
     color: #E5E5E5;
 }
 
-/* Цитати */
 body.dark-theme blockquote,
 body.dark-theme .tutor-quote {
     background-color: #383838;

@@ -1,8 +1,3 @@
-/* ========================================
-   NSchool — лабораторна робота №4
-   Спільні інтерактивні стилі та темна тема
-   ======================================== */
-
 .js-info {
     padding: 15px;
     margin: 20px auto;
@@ -142,10 +137,6 @@
     overflow-y: auto;
 }
 
-/* ========================================
-   ТЕМНА ТЕМА
-   ======================================== */
-
 body.dark-theme {
     color-scheme: dark;
 
@@ -186,8 +177,6 @@ body.dark-theme .tutors-page {
     color: var(--ink);
 }
 
-/* Заголовки */
-
 body.dark-theme h1,
 body.dark-theme h2,
 body.dark-theme h3,
@@ -204,8 +193,6 @@ body.dark-theme .modal-box h2 {
     color: var(--cherry);
 }
 
-/* Основний текст */
-
 body.dark-theme p,
 body.dark-theme label,
 body.dark-theme .form-card label,
@@ -221,8 +208,6 @@ body.dark-theme a {
     color: var(--cherry);
     text-decoration: none;
 }
-
-/* Навігація */
 
 body.dark-theme .navbar {
     background: var(--paper);
@@ -272,8 +257,6 @@ body.dark-theme .nav-links li:last-child a:hover {
     box-shadow: 0 12px 26px rgba(104, 21, 47, .28);
 }
 
-/* Мобільне меню */
-
 body.dark-theme .navbar .menu-icon {
     color: var(--ink);
 }
@@ -281,8 +264,6 @@ body.dark-theme .navbar .menu-icon {
 body.dark-theme .navbar .menu-icon span {
     background: var(--ink);
 }
-
-/* Кнопка теми */
 
 body.dark-theme .theme-toggle {
     background: var(--dark-field);
@@ -293,8 +274,6 @@ body.dark-theme .theme-toggle {
 body.dark-theme .theme-toggle:hover {
     background: #41434a;
 }
-
-/* Головна сторінка */
 
 body.dark-theme .hero,
 body.dark-theme .about-school {
@@ -348,8 +327,6 @@ body.dark-theme .school-bottom p {
     color: var(--ink);
 }
 
-/* Картки репетиторів */
-
 body.dark-theme .tutor-card {
     background: var(--paper);
     border-color: var(--line);
@@ -377,8 +354,6 @@ body.dark-theme .tutor-item:nth-child(2) .tutor-image {
 body.dark-theme .tutor-item:nth-child(3) .tutor-image {
     background: #50403e;
 }
-
-/* Кнопки */
 
 body.dark-theme .btn-cherry,
 body.dark-theme .hero .btn-cherry,
@@ -424,8 +399,6 @@ body.dark-theme .btn-white:hover {
     background: #484a52;
 }
 
-/* Градієнтні фони сторінок входу/реєстрації */
-
 body.dark-theme .auth-page {
     background:
         radial-gradient(circle at 12% 18%, rgba(185, 215, 149, .14), transparent 28%),
@@ -433,16 +406,12 @@ body.dark-theme .auth-page {
         linear-gradient(135deg, #18191c 0%, #202126 48%, #2b2730 100%);
 }
 
-/* Градієнт для сторінок викладачів */
-
 body.dark-theme .choice-page {
     background:
         radial-gradient(circle at 10% 12%, rgba(239, 161, 186, .13), transparent 26%),
         radial-gradient(circle at 92% 84%, rgba(185, 215, 149, .15), transparent 28%),
         linear-gradient(135deg, #18191c 0%, #212228 50%, #26232a 100%);
 }
-
-/* Форми та профіль */
 
 body.dark-theme .form-card,
 body.dark-theme .teacher-profile,
@@ -455,8 +424,6 @@ body.dark-theme .modal-box {
     box-shadow: var(--shadow);
     backdrop-filter: blur(4px);
 }
-
-/* Поля введення */
 
 body.dark-theme .form-card input,
 body.dark-theme .form-card textarea,
@@ -480,14 +447,10 @@ body.dark-theme .form-card .is-invalid {
     border: 2px solid var(--error) !important;
 }
 
-/* Профіль */
-
 body.dark-theme .avatar {
     background: var(--matcha);
     color: #292c24;
 }
-
-/* Сторінки репетиторів */
 
 body.dark-theme .teacher-tags span {
     background: var(--matcha);
@@ -536,13 +499,9 @@ body.dark-theme .choice-option input:focus-visible + span {
     outline-color: var(--cherry);
 }
 
-/* Модальне вікно */
-
 body.dark-theme .modal-overlay {
     background: rgba(0, 0, 0, .75);
 }
-
-/* Валідація */
 
 body.dark-theme .error-message {
     color: var(--error);
@@ -563,8 +522,6 @@ body.dark-theme .choice-message.error:not(:empty) {
     color: var(--error);
 }
 
-/* Таблиці */
-
 body.dark-theme table,
 body.dark-theme td {
     background: var(--paper);
@@ -576,8 +533,6 @@ body.dark-theme th {
     background: #41483b;
     color: #d3e6bf;
 }
-
-/* Футер */
 
 body.dark-theme footer {
     background: #202126;
@@ -594,8 +549,6 @@ body.dark-theme .js-info {
     color: var(--muted);
 }
 
-/* Фокус */
-
 body.dark-theme a:focus-visible,
 body.dark-theme button:focus-visible,
 body.dark-theme input:focus-visible,
@@ -603,8 +556,6 @@ body.dark-theme textarea:focus-visible,
 body.dark-theme select:focus-visible {
     outline-color: var(--cherry);
 }
-
-/* Адаптивність */
 
 @media (max-width: 850px) {
     .navbar .theme-toggle {
